@@ -1,16 +1,24 @@
-## Hi there 👋
+# Ahmad Sayyid Al Adam
 
-<!--
-**Sayyidaladam/Sayyidaladam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Peneliti studi Al-Qur'an — magister tafsir (PTIQ Jakarta), visiting scholar di University of California, Riverside. Bekerja di persimpangan tafsir klasik, maqāṣid Ibn ʿĀshūr, dan fenomenologi Marion, dengan laboratorium riset terbuka sebagai cara kerja.
 
-Here are some ideas to get you started:
+## Lab & proyek terbuka
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[geometryqu — Lab Geometri Al-Qur'an](https://sayyidaladam.github.io/geometryqu/)**
+  Komposisi cincin, sarang lebah 114 surah, dan lapis munasabah — 51 model dengan status validasi terbuka. Trilingual ID/EN/AR.
+  Repo: [Sayyidaladam/geometryqu](https://github.com/Sayyidaladam/geometryqu)
+
+- **[nazm-corpus — Lab Korpus Al-Qur'an](https://github.com/Sayyidaladam/nazm-corpus)**
+  Korpus Al-Qur'an beranotasi multilapis berbahasa Indonesia: morfologi, i'rab, tema, qiraat, perbandingan tafsir, dan graf pengetahuan — setiap klaim berlabel TERVALIDASI atau DRAF.
+
+- **[Ukhuwah Dzakaiyah](https://sayyidaladam.github.io/Ahmad-Sayyid-AI-Adam/)**
+  Skill pengembangan riset yang menguji konsep persaudaraan manusia–AI (HAFF) dengan gerbang 'illah dan tipologi klasik — hasil sementaranya: kategori normatif satu arah, bukan persaudaraan timbal-balik.
+  Repo: [Sayyidaladam/Ahmad-Sayyid-AI-Adam](https://github.com/Sayyidaladam/Ahmad-Sayyid-AI-Adam)
+
+## Minat riset
+
+Tafsir & maqāṣid · komposisi cincin (nazm) · etika AI dalam Islam · fenomenologi agama · kemanusiaan digital
+
+---
+
+*Semua lab di atas berlisensi terbuka (kode MIT; konten & data CC BY 4.0) — silakan dikutip dengan atribusi.*
