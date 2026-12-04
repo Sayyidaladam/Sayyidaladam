@@ -17,7 +17,11 @@ Peneliti studi Al-Qur'an — magister tafsir (PTIQ Jakarta), visiting scholar di
 
 ## Jalur legal tech
 
-Latar belakang saya sarjana hukum (UGM), dan jalur legal tech tetap saya lanjutkan — berangkat dari materi dan kurikulum terbuka yang saya pelajari sejak 2021:
+Latar belakang saya sarjana hukum (UGM), dan jalur legal tech tetap saya lanjutkan. Lab saya sendiri:
+
+- **[Lab Legal Tech](https://github.com/Sayyidaladam/legal-tech-lab)** — lab terbuka: otomasi dokumen berbahasa Indonesia (Docassemble) dan jembatan hukum positif × hukum Islam
+
+Berangkat dari materi dan kurikulum terbuka yang saya pelajari sejak 2021:
 
 - [codingthelaw](https://github.com/Sayyidaladam/codingthelaw) · [legal-tech-class](https://github.com/Sayyidaladam/legal-tech-class) — pemrograman untuk praktik hukum, termasuk platform Docassemble
 - [computer-science](https://github.com/Sayyidaladam/computer-science) — jalur belajar ilmu komputer otodidak yang saya tempuh
