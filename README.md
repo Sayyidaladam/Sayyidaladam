@@ -15,6 +15,13 @@ Peneliti studi Al-Qur'an — magister tafsir (PTIQ Jakarta), visiting scholar di
   Skill pengembangan riset yang menguji konsep persaudaraan manusia–AI (HAFF) dengan gerbang 'illah dan tipologi klasik — hasil sementaranya: kategori normatif satu arah, bukan persaudaraan timbal-balik.
   Repo: [Sayyidaladam/Ahmad-Sayyid-AI-Adam](https://github.com/Sayyidaladam/Ahmad-Sayyid-AI-Adam)
 
+## Jalur legal tech
+
+Latar belakang saya sarjana hukum (UGM), dan jalur legal tech tetap saya lanjutkan — berangkat dari materi dan kurikulum terbuka yang saya pelajari sejak 2021:
+
+- [codingthelaw](https://github.com/Sayyidaladam/codingthelaw) · [legal-tech-class](https://github.com/Sayyidaladam/legal-tech-class) — pemrograman untuk praktik hukum, termasuk platform Docassemble
+- [computer-science](https://github.com/Sayyidaladam/computer-science) — jalur belajar ilmu komputer otodidak yang saya tempuh
+
 ## Minat riset
 
 Tafsir & maqāṣid · komposisi cincin (nazm) · etika AI dalam Islam · fenomenologi agama · kemanusiaan digital
